@@ -1,6 +1,6 @@
 {
-  "name": "Telegram Mini App",
-  "description": "Ứng dụng Telegram Mini App tích hợp SDK hiển thị thông tin người dùng.",
+  "name": "GoldWorld",
+  "description": "GoldWorld is an engaging Telegram Mini App gold mining game where players tap to mine real-time gold, watch sponsored ads to refill energy or claim bonuses, upgrade attributes, and prepare for future PvP and Wallet integrations.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

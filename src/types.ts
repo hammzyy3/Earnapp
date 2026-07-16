@@ -56,6 +56,8 @@ export interface TelegramWebApp {
   viewportStableHeight: number;
   headerColor: string;
   backgroundColor: string;
+  setHeaderColor?: (color: string) => void;
+  setBackgroundColor?: (color: string) => void;
   ready: () => void;
   expand: () => void;
   close: () => void;
@@ -80,10 +82,33 @@ export interface TelegramWebApp {
   ) => void;
 }
 
+export interface UserStats {
+  id: number;
+  first_name: string;
+  username: string;
+  gold: number;
+  energy: number;
+  level: number;
+  maxEnergy: number;
+  lastEnergyUpdate: number;
+  refillAdsWatchedToday: number;
+  lastRefillAdWatchDay: string;
+  bonusAdsWatchedToday: number;
+  lastBonusAdWatchDay: string;
+  lastBonusAdWatchTime: number;
+  boosterActiveUntil: number;
+}
+
 declare global {
   interface Window {
     Telegram?: {
       WebApp: TelegramWebApp;
+    };
+    // Adsgram simulated or real global interface
+    Adsgram?: {
+      init: (config: { blockId: string }) => {
+        show: () => Promise<{ done: boolean; description: string }>;
+      };
     };
   }
 }
