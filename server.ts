@@ -7,7 +7,7 @@ import { createServer as createViteServer } from "vite";
 
 // Firebase Config provided by the user
 const firebaseConfig = {
-  apiKey: "AIzaSyA14Gu3oJO19CZJASZ7Q-msP2CtfM-HzoM",
+  apiKey: process.env.FIREBASE_API_KEY || "AIzaSyA14Gu3oJO19CZJASZ7Q-msP2CtfM-HzoM",
   authDomain: "telegoldworld.firebaseapp.com",
   databaseURL: "https://telegoldworld-default-rtdb.asia-southeast1.firebasedatabase.app",
   projectId: "telegoldworld",
